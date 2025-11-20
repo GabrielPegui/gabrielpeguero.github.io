@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gabriel Peguero — Software Developer</title>
+  <meta name="description" content="Gabriel Peguero — Fullstack & Backend Developer (Django, PHP, MySQL). Portfolio and contact." />
+  <style>
+    :root{
+      --accent:#1ABDB8; /* chosen color */
+      --bg:#ffffff;
+      --muted:#6b7280;
+      --text:#0b1220;
+      --card:#f7f9fa;
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+    a{color:var(--accent);text-decoration:none}
+    header{padding:28px 20px;display:flex;align-items:center;justify-content:space-between;max-width:1100px;margin:0 auto}
+    .brand{display:flex;gap:16px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0ab3a8);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav{display:flex;gap:18px;align-items:center}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;font-weight:600}
+
+    .hero{max-width:1100px;margin:20px auto;padding:40px 20px;display:grid;grid-template-columns:1fr 360px;gap:32px;align-items:center}
+    .hero-left h1{font-size:28px;margin:0 0 8px}
+    .hero-left p{color:var(--muted);margin:0 0 16px}
+    .hero-links{display:flex;gap:12px}
+
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(12,12,14,0.06)}
+
+    .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .skill{background:white;padding:8px 10px;border-radius:8px;border:1px solid #e6eef0;font-weight:600;color:#163241}
+
+    main{max-width:1100px;margin:18px auto;padding:0 20px}
+    .section{margin:30px 0}
+    h2{font-size:20px;margin:0 0 14px}
+
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project{padding:16px;border-radius:10px;background:#fff;border:1px solid #eef6f6}
+    .project h3{margin:0 0 6px}
+    .project p{margin:0;color:var(--muted);font-size:14px}
+    .project .tags{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+    .tag{font-size:12px;padding:6px 8px;border-radius:8px;background:#f0fbfa;border:1px solid #e6f7f6;color:#0a6f6a}
+
+    .experience{display:grid;gap:12px}
+    .exp{display:flex;gap:12px;padding:14px;border-radius:10px;background:#fff;border:1px solid #eef6f6}
+    .exp .meta{min-width:130px;color:var(--muted);font-size:14px}
+    .exp .desc h4{margin:0 0 6px}
+
+    .footer{max-width:1100px;margin:28px auto;padding:20px 20px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* responsive */
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .projects{grid-template-columns:1fr}
+      header{padding:18px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">GP</div>
+      <div>
+        <div style="font-weight:800">Gabriel Peguero</div>
+        <div style="color:var(--muted);font-size:13px">Fullstack & Backend Developer — Django • PHP • MySQL</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="btn">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Fullstack & Backend Developer</h1>
+      <p>Building reliable SaaS platforms, data pipelines and web applications. Strong experience with Python/Django, PHP, MySQL/SQL Server and multi-tenant architectures.</p>
+      <div class="hero-links">
+        <a class="btn" href="#contact">Hire me</a>
+        <a style="padding:10px 14px;border-radius:8px;border:1px solid rgba(10,189,184,0.15);font-weight:700" href="mailto:gabrielpeguero69@gmail.com">gabrielpeguero69@gmail.com</a>
+      </div>
+
+      <div style="margin-top:18px" class="card">
+        <strong>Location</strong>
+        <div style="color:var(--muted);margin-top:6px">Santo Domingo, Dominican Republic — Remote-friendly</div>
+        <div class="skills" style="margin-top:12px">
+          <div class="skill">Python / Django</div>
+          <div class="skill">PHP / Laravel</div>
+          <div class="skill">MySQL / SQL Server</div>
+          <div class="skill">JavaScript / Dart</div>
+          <div class="skill">REST APIs</div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="card">
+      <div style="font-weight:800">Contact</div>
+      <div style="color:var(--muted);margin-top:8px">Santo Domingo, Dominican Republic</div>
+      <div style="margin-top:6px">Phone: <a href="tel:+18296388581">+1 (829) 638-8581</a></div>
+      <div style="margin-top:6px">Email: <a href="mailto:gabrielpeguero69@gmail.com">gabrielpeguero69@gmail.com</a></div>
+      <div style="margin-top:12px">
+        <a href="#projects" style="display:inline-block;margin-right:8px">View Projects</a>
+        <a href="#experience" style="display:inline-block">Experience</a>
+      </div>
+    </aside>
+  </section>
+
+  <main>
+    <section id="projects" class="section">
+      <h2>Selected Projects</h2>
+      <div class="projects">
+        <div class="project">
+          <h3>Medipross — Medical SaaS Platform</h3>
+          <p>Multi-clinic SaaS platform (web, mobile, desktop) for managing patients, consultations, products and clinic finances. Backend architecture, multi-tenant logic, API design and database optimization.</p>
+          <div class="tags">
+            <div class="tag">Django</div>
+            <div class="tag">REST APIs</div>
+            <div class="tag">MySQL</div>
+            <div class="tag">Flutter</div>
+          </div>
+        </div>
+
+        <div class="project">
+          <h3>Analitikal.net — Electoral Data System</h3>
+          <p>Data analytics modules and backend for large-scale electoral datasets. ETL, reporting and dashboard logic supporting political campaign analysis.</p>
+          <div class="tags">
+            <div class="tag">PHP Backend</div>
+            <div class="tag">Data Analytics</div>
+            <div class="tag">SQL</div>
+          </div>
+        </div>
+
+        <div class="project">
+          <h3>ICAN Medical — Internal Tools</h3>
+          <p>Temporary project building and optimizing internal web tools, database management and technical support for medical operations.</p>
+          <div class="tags">
+            <div class="tag">PHP</div>
+            <div class="tag">SQL Server</div>
+            <div class="tag">Technical Support</div>
+          </div>
+        </div>
+
+        <div class="project">
+          <h3>Misc. Automations & Scripts</h3>
+          <p>Automations for reporting, data cleaning, and deployment helpers used across production systems to reduce manual work and errors.</p>
+          <div class="tags">
+            <div class="tag">Scripting</div>
+            <div class="tag">ETL</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <div class="experience">
+        <div class="exp">
+          <div class="meta">ICAN Medical<br/><small>2025 (3 months)</small></div>
+          <div class="desc">
+            <h4>IT Manager & Fullstack Developer</h4>
+            <p style="color:var(--muted)">Managed infrastructure, developed internal web apps, and maintained databases (MySQL & SQL Server). Implemented fullstack solutions with PHP and JavaScript.</p>
+          </div>
+        </div>
+
+        <div class="exp">
+          <div class="meta">Antrix Corporation<br/><small>2022–2024</small></div>
+          <div class="desc">
+            <h4>Fullstack Developer / DBA</h4>
+            <p style="color:var(--muted)">Built web applications, optimized databases, provided production support and developed data automations. Collaborated with teams to maintain multi-tenant SaaS platforms.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Technical Skills</h2>
+      <div style="display:flex;gap:18px;flex-wrap:wrap">
+        <div style="min-width:240px;padding:12px;background:#fff;border-radius:10px;border:1px solid #eef6f6">
+          <strong>Languages & Frameworks</strong>
+          <div style="color:var(--muted);margin-top:8px">Python (Django), PHP, JavaScript, Dart, Java</div>
+        </div>
+
+        <div style="min-width:240px;padding:12px;background:#fff;border-radius:10px;border:1px solid #eef6f6">
+          <strong>Databases</strong>
+          <div style="color:var(--muted);margin-top:8px">MySQL / MariaDB, SQL Server, PostgreSQL</div>
+        </div>
+
+        <div style="min-width:240px;padding:12px;background:#fff;border-radius:10px;border:1px solid #eef6f6">
+          <strong>Tools</strong>
+          <div style="color:var(--muted);margin-top:8px">Git, Postman, REST APIs, Linux CLI, Flutter</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div style="display:flex;gap:18px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px;padding:16px;background:#fff;border-radius:10px;border:1px solid #eef6f6">
+          <strong>Get in touch</strong>
+          <p style="color:var(--muted);margin-top:8px">Email: <a href="mailto:gabrielpeguero69@gmail.com">gabrielpeguero69@gmail.com</a><br/>Phone: <a href="tel:+18296388581">+1 (829) 638-8581</a></p>
+          <p style="color:var(--muted);font-size:13px">Download CV: <a href="/resume.pdf">Resume (PDF)</a> — (replace resume.pdf in your repo)</p>
+        </div>
+
+        <div style="flex:1;min-width:260px;padding:16px;background:#fff;border-radius:10px;border:1px solid #eef6f6">
+          <strong>Quick Links</strong>
+          <p style="color:var(--muted);margin-top:8px"><a href="#projects">Projects</a> · <a href="#experience">Experience</a> · <a href="#skills">Skills</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © Gabriel Peguero — Built for job applications • GitHub: (add link) • Email: gabrielpeguero69@gmail.com
+  </footer>
+</body>
+</html>
